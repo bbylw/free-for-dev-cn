@@ -12,7 +12,7 @@
     "fmt": "vp fmt"
   },
   "devDependencies": {
-    "typescript": "~7.0.2",
+    "typescript": "~7.1.2",
     "vite": "catalog:",
     "vite-plus": "catalog:"
   },
