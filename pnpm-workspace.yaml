@@ -1,6 +1,8 @@
 catalog:
   vite: npm:@voidzero-dev/vite-plus-core@8.4.4000
   vite-plus: 1.11.0
+allowBuilds:
+  docsify: false
 minimumReleaseAgeExclude:
   - "@typescript/typescript-aix-ppc64@7.1.2"
   - "@typescript/typescript-android-arm64@7.1.2"
