@@ -18,7 +18,7 @@
   * [主要云服务商](#主要云服务商)
   * [云管理解决方案](#云管理解决方案)
   * [分析、事件和统计](#分析事件和统计)
-  * [APIs, Data and ML](#apis-data-and-ml)
+  * [API、数据与机器学习](#api数据与机器学习)
   * [工件仓库](#工件仓库)
   * [BaaS（后端即服务）](#baas后端即服务)
   * [低代码平台](#低代码平台)
@@ -177,7 +177,7 @@
     * [Showtime](https://zoho.com/showtime) - 又一款用于培训的会议软件，远程会议最多 5 名参会者。
     * [Notebook](https://zoho.com/notebook) - Evernote 的免费替代品。
     * [Wiki](https://zoho.com/wiki) - 三个用户免费，50 MB 存储、无限页面、zip 备份、RSS 和 Atom 订阅源、访问控制和可自定义的 CSS。
-    * [Subscriptions](https://zoho.com/subscriptions) - recurring 账单管理，20 个客户/订阅 & 1 个用户免费，所有支付托管由 Zoho 完成。存储最近 40 个订阅指标
+    * [Subscriptions](https://zoho.com/subscriptions) - 周期性账单管理，20 个客户/订阅 & 1 个用户免费，所有支付托管由 Zoho 完成。存储最近 40 个订阅指标
     * [Checkout](https://zoho.com/checkout) - 产品账单管理，3 个页面 & 最多 50 笔支付。
     * [Desk](https://zoho.com/desk) - 客户支持管理，三个坐席、私有知识库和电子邮件工单。与 [Assist](https://zoho.com/assist) 集成，提供一名远程技术人员和 5 台无人值守计算机。
     * [Cliq](https://zoho.com/cliq) - 团队聊天软件，100 GB 存储、无限用户、每频道 100 个用户 & 单点登录。

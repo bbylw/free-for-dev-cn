@@ -12,6 +12,7 @@
     "fmt": "vp fmt"
   },
   "devDependencies": {
+    "docsify": "5.1.0",
     "typescript": "~7.1.2",
     "vite": "catalog:",
     "vite-plus": "catalog:"

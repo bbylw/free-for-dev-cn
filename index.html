@@ -1,9 +1,11 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="zh-CN" data-theme="light">
   <head>
     <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta charset="UTF-8" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#0f766e" />
 
     <!-- HTML Meta Tags -->
     <title>免费开发者服务大全</title>
@@ -11,6 +13,25 @@
       name="description"
       content="开发者和开源作者现在有大量提供免费套餐的服务，但很难找到所有这些服务来做出明智的决定。"
     />
+    <link rel="canonical" href="https://free-dev.ndjp.net/" />
+
+    <!-- Theme initialization (avoids a flash of the wrong theme) -->
+    <script>
+      (() => {
+        try {
+          const saved = localStorage.getItem("theme");
+          const theme =
+            saved === "light" || saved === "dark"
+              ? saved
+              : window.matchMedia("(prefers-color-scheme: dark)").matches
+                ? "dark"
+                : "light";
+          document.documentElement.dataset.theme = theme;
+        } catch {
+          document.documentElement.dataset.theme = "light";
+        }
+      })();
+    </script>
 
     <!-- Google / Search Engine Tags -->
     <meta itemprop="name" content="免费开发者服务大全" />
@@ -18,23 +39,18 @@
       itemprop="description"
       content="开发者和开源作者现在有大量提供免费套餐的服务，但很难找到所有这些服务来做出明智的决定。"
     />
-    <meta
-      itemprop="image"
-      content="https://raw.githubusercontent.com/ripienaar/free-for-dev/master/logo.webp"
-    />
+    <meta itemprop="image" content="https://free-dev.ndjp.net/logo.webp" />
 
     <!-- Facebook Meta Tags -->
-    <meta property="og:url" content="https://free-for.dev" />
+    <meta property="og:url" content="https://free-dev.ndjp.net/" />
     <meta property="og:type" content="website" />
+    <meta property="og:locale" content="zh_CN" />
     <meta property="og:title" content="免费开发者服务大全" />
     <meta
       property="og:description"
       content="开发者和开源作者现在有大量提供免费套餐的服务，但很难找到所有这些服务来做出明智的决定。"
     />
-    <meta
-      property="og:image"
-      content="https://raw.githubusercontent.com/ripienaar/free-for-dev/master/logo.webp"
-    />
+    <meta property="og:image" content="https://free-dev.ndjp.net/logo.webp" />
 
     <!-- Twitter Meta Tags -->
     <meta name="twitter:card" content="summary_large_image" />
@@ -43,19 +59,7 @@
       name="twitter:description"
       content="开发者和开源作者现在有大量提供免费套餐的服务，但很难找到所有这些服务来做出明智的决定。"
     />
-    <meta
-      name="twitter:image"
-      content="https://raw.githubusercontent.com/ripienaar/free-for-dev/master/logo.webp"
-    />
-
-    <!-- Stylesheets -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify/themes/vue.css" />
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/docsify-darklight-theme@latest/dist/style.min.css"
-      title="docsify-darklight-theme"
-      type="text/css"
-    />
+    <meta name="twitter:image" content="https://free-dev.ndjp.net/logo.webp" />
 
     <!-- Favicon -->
     <link rel="icon" href="/logo.webp" type="image/webp" />
